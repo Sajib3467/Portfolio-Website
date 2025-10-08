@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajib Portfolio - Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+            color: white;
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            padding: 50px 0;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #00ff88, #0088ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+        
+        .status {
+            background: rgba(0, 255, 136, 0.1);
+            border: 1px solid #00ff88;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #00ff88, #0088ff);
+            color: #0a0a0a;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🚀 Sajib's Portfolio</h1>
+
+        <div class="status">
+            <h2>✅ Website is Working!</h2>
+            <p>If you can see this page, your server is running correctly.</p>
+        </div>
+
+        <div>
+            <h3>🛠️ Full Stack Developer</h3>
+            <p>Specializing in: HTML, CSS, JavaScript, React, Python, Django, MySQL, SQLite</p>
+        </div>
+
+        <div>
+            <a href="#" class="btn" onclick="alert('React portfolio is being built!')">View React Portfolio</a>
+            <a href="#" class="btn" onclick="showSkills()">My Skills</a>
+        </div>
+
+        <div id="skills" style="display: none; margin-top: 30px;">
+            <h3>💻 Technical Skills:</h3>
+            <div style="text-align: left; max-width: 400px; margin: 0 auto;">
+                <p>🎨 <strong>Frontend:</strong> HTML5, CSS3, JavaScript, React.js</p>
+                <p>⚙️ <strong>Backend:</strong> Python, Django</p>
+                <p>🗄️ <strong>Database:</strong> MySQL, SQLite</p>
+                <p>🛠️ <strong>Tools:</strong> Git, VS Code, Linux</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showSkills() {
+            const skills = document.getElementById('skills');
+            skills.style.display = skills.style.display === 'none' ? 'block' : 'none';
+        }
+
+        // Simple animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.container');
+            container.style.opacity = '0';
+            container.style.transform = 'translateY(50px)';
+            container.style.transition = 'all 1s ease';
+
+            setTimeout(() => {
+                container.style.opacity = '1';
+                container.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body>
+
+</html>
